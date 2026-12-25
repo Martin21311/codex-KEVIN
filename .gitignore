@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+.env
+kevin-stats.js
+kevin-look.js
+*.log
+*.jsonl
